@@ -12,6 +12,7 @@
 | 作用域   | `com.dragon.read`（番茄免费小说）                             |
 | 框架    | LSPosed / libxposed API 102（min/targetApiVersion=102） |
 | 源码仓库  | https://github.com/jdx805/FanqieNovelPurifier         |
+| LSP 仓库 | https://github.com/Xposed-Modules-Repo/io.github.jdx805.fanqiepurifier |
 | 测试版本  | 番茄免费小说 7.3.7.33 / versionCode 73733，LSPosed 2.2.3     |
 
 ## 功能
